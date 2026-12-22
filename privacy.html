@@ -45,7 +45,7 @@
         <div class="container">
           <p class="eyebrow">Legal</p>
           <h1>Privacy Policy</h1>
-          <p class="updated">Last updated: 2 October 2026 · Effective: 2 October 2026</p>
+          <p class="updated">Last updated: 22 December 2026 · Effective: 22 December 2026</p>
         </div>
       </section>
 
@@ -83,8 +83,9 @@
             <div class="summary">
               <p><strong>In short</strong></p>
               <ul>
-                <li>Your study sessions, planner, notes and note photos are stored only on your phone. We never receive them.</li>
-                <li>Signing in with Google and using the Library tab are optional. Only then is some data stored online, with our provider Supabase.</li>
+                <li>Your study sessions, planner, notes and note photos are stored on your phone. We keep no copy of them.</li>
+                <li>The AI quiz is optional. If you ask for one, the notes and photos you pick are sent through our server to OpenAI, which writes the quiz.</li>
+                <li>Signing in with Google, the Library tab and the AI quiz are optional. Only then is some data stored online, with our provider Supabase.</li>
                 <li>We do not show ads, use analytics or tracking tools, or sell or rent your data.</li>
                 <li>You can delete your account and data at any time, in the app or by emailing us.</li>
               </ul>
@@ -93,18 +94,25 @@
             <h2 id="information-stored-only-on-your-device">1. Information stored only on your device</h2>
             <p>
               Most of InLibrary works offline. The following is saved in the app’s private storage on your
-              phone and is <strong>not</strong> sent to us or to anyone else:
+              phone and is <strong>not</strong> sent to us or to anyone else, apart from the two exceptions below:
             </p>
             <ul>
               <li>Study sessions: start and end times, duration, and the subject or topic you studied.</li>
               <li>Planner: your subjects, topics, to-dos and daily study goal.</li>
               <li>Notes: note titles and text, and any photos you attach (copied into the app’s storage).</li>
+              <li>AI quizzes you have made, with your answers and results.</li>
               <li>App settings, your setup choices, and the in-app lamp and reward progress.</li>
             </ul>
             <p>
-              The only exception is if you join a library: then your weekly study total and the name of
-              the subject you are currently studying are shared with that library, as described in
-              section 2. Individual sessions, notes and photos are never uploaded.
+              There are two exceptions, both optional and both described in section 2:
+            </p>
+            <ul>
+              <li><strong>If you join a library,</strong> your weekly study total and the name of the subject you are currently studying are shared with that library.</li>
+              <li><strong>If you ask for an AI quiz,</strong> the text and photos of the notes you pick are sent to OpenAI to write it.</li>
+            </ul>
+            <p>
+              Individual study sessions are never uploaded, and notes and photos are sent only when you ask
+              for an AI quiz.
             </p>
             <p>
               This data stays on your phone until you delete it in the app, use “Delete account”, or
@@ -114,7 +122,7 @@
 
             <h2 id="information-processed-online-optional-features">2. Information processed online (optional features)</h2>
             <p>
-              We only process data on our servers if you choose to sign in or use the Library tab. Our
+              We only process data on our servers if you choose to sign in, use the Library tab or ask for an AI quiz. Our
               backend is provided by Supabase (database, sign-in and real-time services).
             </p>
 
@@ -143,6 +151,23 @@
               your session ends or you go offline.
             </p>
 
+            <h3>AI quiz from your notes</h3>
+            <p>
+              If you sign in with Google and ask for a quiz, the app sends the text of the notes you pick,
+              and smaller copies of the photos in them, through our server to OpenAI, whose AI model writes
+              the questions. The app asks for your agreement before your first quiz. If you never ask for a
+              quiz, nothing is sent.
+            </p>
+            <ul>
+              <li><strong>Our server</strong> passes your notes and photos on and does not store them. The finished quiz is saved only on your phone.</li>
+              <li><strong>OpenAI</strong> processes them for us. By default it does not use this data to train its models. It may keep it for up to 30 days to detect abuse, or longer if the law requires it or if it is needed to protect its services or others from harm. See <a href="https://developers.openai.com/api/docs/guides/your-data">how OpenAI handles API data</a>.</li>
+              <li><strong>We store a usage record</strong> linked to your account: when you asked for a quiz, whether it worked, and how much AI processing it used. We need it for the daily limit and to control costs. It contains none of your notes, photos or questions.</li>
+            </ul>
+            <p>
+              Please leave out of your quizzes any note or photo that shows sensitive personal information,
+              yours or someone else’s. AI can make mistakes, so check important answers in your study material.
+            </p>
+
             <h3>Technical data</h3>
             <p>
               When the app connects to our servers, our provider automatically processes technical data
@@ -160,15 +185,16 @@
                   <tr><td>Camera</td><td>To scan a page into a note, only when you tap the scan button.</td></tr>
                   <tr><td>Photos / media</td><td>To attach a picture to a note, only when you choose one.</td></tr>
                   <tr><td>Audio settings</td><td>To play session sounds. The app does not use the microphone or record audio.</td></tr>
-                  <tr><td>Internet</td><td>For optional sign-in and the Library tab.</td></tr>
+                  <tr><td>Internet</td><td>For optional sign-in, the Library tab, the AI quiz and searching our ready-made study plans.</td></tr>
                 </tbody>
               </table>
             </div>
-            <p>Photos and scans stay on your device. You can withdraw permissions at any time in your phone’s settings.</p>
+            <p>Photos and scans stay on your device unless you ask for an AI quiz from a note that contains them. You can withdraw permissions at any time in your phone’s settings.</p>
 
             <h2 id="how-we-use-information">4. How we use information</h2>
             <ul>
-              <li>To provide the app’s features: your account, libraries, weekly totals and live presence.</li>
+              <li>To provide the app’s features: your account, libraries, weekly totals, live presence and AI quizzes.</li>
+              <li>To apply the daily AI quiz limit and control its cost.</li>
               <li>To keep the service secure and prevent abuse.</li>
               <li>To respond to your requests and support emails.</li>
               <li>To comply with legal obligations.</li>
@@ -181,7 +207,7 @@
             <h2 id="who-we-share-information-with">5. Who we share information with</h2>
             <ul>
               <li><strong>Other library members</strong> see your display name, weekly study total and live presence, as described above. Only people in the same library can see this.</li>
-              <li><strong>Service providers</strong> who process data on our behalf: Supabase (hosting, database, sign-in; <a href="https://supabase.com/privacy">Supabase privacy policy</a>) and Google (sign-in; <a href="https://policies.google.com/privacy">Google privacy policy</a>).</li>
+              <li><strong>Service providers</strong> who process data on our behalf: Supabase (hosting, database, sign-in; <a href="https://supabase.com/privacy">Supabase privacy policy</a>), Google (sign-in; <a href="https://policies.google.com/privacy">Google privacy policy</a>) and OpenAI (writing AI quizzes; <a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a>).</li>
               <li><strong>Authorities</strong>, if we are required to by law or to protect the rights and safety of users.</li>
             </ul>
             <p>
@@ -194,6 +220,8 @@
             <ul>
               <li><strong>On-device data:</strong> until you delete it or uninstall the app.</li>
               <li><strong>Account and library data:</strong> for as long as your account exists. When you delete your account, it is removed from our live database immediately (in the app) or within 30 days of your email request.</li>
+              <li><strong>Notes and photos sent for an AI quiz:</strong> not stored by us. OpenAI may keep them for up to 30 days, or longer in the cases described in section 2.</li>
+              <li><strong>AI quiz usage record:</strong> for as long as your account exists. It is deleted with your account.</li>
               <li><strong>Live presence:</strong> never stored; it disappears when you go offline.</li>
               <li><strong>Technical logs and backups</strong> kept by our provider may hold residual copies for a short period before they are automatically overwritten.</li>
             </ul>
@@ -201,8 +229,8 @@
             <h2 id="deleting-your-data">7. Deleting your data</h2>
             <p>
               If you signed in with Google, go to <strong>Settings → Delete account</strong> in the app.
-              This deletes your account, your library memberships and any library you created from our
-              servers, and erases all InLibrary data on your phone. You can also email us. Full steps are
+              This deletes your account, your library memberships, any library you created and your AI quiz
+              usage record from our servers, and erases all InLibrary data on your phone. You can also email us. Full steps are
               on the <a href="delete-account.html">account deletion page</a>.
             </p>
 
@@ -228,7 +256,7 @@
               <li>tell you what personal data we hold about you and how we use it;</li>
               <li>correct or update inaccurate data;</li>
               <li>delete your data;</li>
-              <li>withdraw your consent. You can stop using online features or delete your account at any time; this does not affect processing done before withdrawal;</li>
+              <li>withdraw your consent. You can stop using online features, including the AI quiz, or delete your account at any time; this does not affect processing done before withdrawal;</li>
               <li>nominate another person to exercise your rights if you die or become incapacitated, as provided under Indian law.</li>
             </ul>
             <p>Email us at <a href="mailto:yehdhruvkr@gmail.com">yehdhruvkr@gmail.com</a>. We will respond within 30 days.</p>
