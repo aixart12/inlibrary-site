@@ -70,7 +70,7 @@ use find-and-replace across all `*.html` files.
 |---|---|---|
 | Publisher name | `Dhruv Kumar` | all pages |
 | Contact / grievance email | `yehdhruvkr@gmail.com` | all pages |
-| Policy date | `2 October 2026` | `privacy.html`, `terms.html`, `delete-account.html` |
+| Policy date | `22 December 2026` | `privacy.html`, `terms.html`, `delete-account.html` |
 | Copyright year | `© 2026` | page footers |
 | Android package | `com.dhruv.inlibrary` | `privacy.html` |
 | Liability cap | `₹1,000` | `terms.html` |
@@ -147,12 +147,23 @@ description if you want.
 Use this as a starting point when you fill in the Play Console form. Check it against the
 current app before you submit.
 
-- **Data collected (only when the user signs in or uses the Library tab):** Personal info: name,
-  email address, user IDs. App activity: other user-generated content (library display name and
-  name, weekly study total).
-- **Shared with third parties:** No. Supabase and Google act as service providers, which Play
+- **Data collected, all optional, none processed ephemerally:**
+
+  | Play data type | What it is here | Purposes to tick |
+  |---|---|---|
+  | Personal info: Name | Google name, library display name | App functionality, Account management |
+  | Personal info: Email address | Google sign-in | App functionality, Account management |
+  | Personal info: User IDs | Account id | App functionality, Account management |
+  | Photos and videos: Photos | Note photos sent for an AI quiz | App functionality |
+  | App activity: Other user-generated content | Note text sent for an AI quiz, library name, weekly study total | App functionality |
+  | App activity: App interactions | AI quiz usage record (when, how much) | App functionality, Fraud prevention, security and compliance |
+
+- **Why "not ephemeral" for notes and photos:** our server keeps nothing, but OpenAI may keep API data
+  for up to 30 days, so it is not held only in memory.
+- **Shared with third parties:** No. Supabase, Google and OpenAI act as service providers, which Play
   does not count as sharing.
 - **Encrypted in transit:** Yes.
 - **Users can request deletion:** Yes (in the app and by email).
 - **Optional:** Yes. All online data comes from optional features.
-- Data kept only on the device (sessions, notes, photos) does not count as "collected".
+- Data kept only on the device (sessions, planner, notes and photos never used for a quiz, quiz
+  results) does not count as "collected".
