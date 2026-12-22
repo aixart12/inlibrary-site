@@ -154,16 +154,17 @@ current app before you submit.
   | Personal info: Name | Google name, library display name | App functionality, Account management |
   | Personal info: Email address | Google sign-in | App functionality, Account management |
   | Personal info: User IDs | Account id | App functionality, Account management |
-  | Photos and videos: Photos | Note photos sent for an AI quiz | App functionality |
-  | App activity: Other user-generated content | Note text sent for an AI quiz, library name, weekly study total | App functionality |
-  | App activity: App interactions | AI quiz usage record (when, how much) | App functionality, Fraud prevention, security and compliance |
+  | Photos and videos: Photos | Note photos sent for an AI quiz or revision cards | App functionality |
+  | App activity: Other user-generated content | Note text sent for an AI quiz or revision cards, subject and topic names sent for an AI weekly note, library name, weekly study total | App functionality |
+  | App activity: Other actions | Study time, days studied, topics finished, quiz scores and days to the exam, sent for an AI weekly note | App functionality |
+  | App activity: App interactions | AI usage record (when, how much) | App functionality, Fraud prevention, security and compliance |
 
-- **Why "not ephemeral" for notes and photos:** our server keeps nothing, but OpenAI may keep API data
+- **Why "not ephemeral" for notes, photos and study numbers:** our server keeps nothing, but OpenAI may keep API data
   for up to 30 days, so it is not held only in memory.
 - **Shared with third parties:** No. Supabase, Google and OpenAI act as service providers, which Play
   does not count as sharing.
 - **Encrypted in transit:** Yes.
 - **Users can request deletion:** Yes (in the app and by email).
 - **Optional:** Yes. All online data comes from optional features.
-- Data kept only on the device (sessions, planner, notes and photos never used for a quiz, quiz
-  results) does not count as "collected".
+- Data kept only on the device (individual sessions, notes and photos never used for a quiz or cards,
+  quiz questions and answers, revision cards) does not count as "collected".
